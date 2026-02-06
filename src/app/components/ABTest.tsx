@@ -52,3 +52,4 @@ export function ABTest({ experimentKey, control, variants }: ABTestProps) {
 
   return <>{control}</>
 }
+

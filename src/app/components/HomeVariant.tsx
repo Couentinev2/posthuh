@@ -90,10 +90,10 @@ export function HomeVariant() {
       {/* Testimonial - VARIANT: Single powerful testimonial */}
       <section className="px-8 py-16">
         <div className="max-w-4xl mx-auto bg-white/5 backdrop-blur-sm rounded-3xl p-12 text-center border border-white/10">
-          <div className="text-5xl mb-6">"</div>
+          <div className="text-5xl mb-6">&ldquo;</div>
           <p className="text-2xl text-white mb-6">
             NovaTech saved us 30 hours per week and increased our conversion rate by 47%.
-            It's the best investment we've made this year.
+            It&apos;s the best investment we&apos;ve made this year.
           </p>
           <div className="flex items-center justify-center gap-4">
             <div className="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center text-white font-bold">JD</div>

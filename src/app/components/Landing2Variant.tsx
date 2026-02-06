@@ -140,7 +140,7 @@ export function Landing2Variant() {
             ].map((review, i) => (
               <div key={i} className="border border-stone-700 p-6">
                 <div className="text-amber-500 mb-3">★★★★★</div>
-                <p className="text-white mb-4">"{review.text}"</p>
+                <p className="text-white mb-4">&ldquo;{review.text}&rdquo;</p>
                 <p className="text-stone-500 text-sm">{review.name}</p>
               </div>
             ))}
